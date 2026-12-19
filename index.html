@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agent Learning Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">AL</span>
+        <span>Agent Learning Lab</span>
+      </a>
+      <nav class="nav-links">
+        <a class="active" href="index.html">Home</a>
+        <a href="lesson.html?id=agents">Lessons</a>
+        <a href="playground.html">Playground</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div>
+        <h1>Learn how AI agents think, use tools, and improve</h1>
+        <p>
+          Walk through four short lessons, check your understanding with a quick quiz, and compare agent versions side by side in the playground.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="lesson.html?id=agents">Start Lesson 1</a>
+          <a class="btn" href="playground.html">Open Playground</a>
+        </div>
+      </div>
+
+      <div class="progress-card">
+        <h2>Your Progress</h2>
+        <p id="overall-label">0 of 4 lessons completed</p>
+        <div class="progress-track">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <button type="button" class="btn btn-sm" id="reset-btn">Reset progress</button>
+      </div>
+    </section>
+
+    <div class="section-head">
+      <h2>Lessons</h2>
+    </div>
+
+    <section class="lesson-grid" id="lesson-grid">
+      <p class="muted">Loading lessons...</p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    Agent Learning Lab
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

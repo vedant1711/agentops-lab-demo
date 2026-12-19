@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson — Agent Learning Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">AL</span>
+        <span>Agent Learning Lab</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a class="active" href="lesson.html?id=agents">Lessons</a>
+        <a href="playground.html">Playground</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="lesson-layout">
+      <aside class="card">
+        <h3 style="margin-top: 0; font-size: 14px; color: #64748b; text-transform: uppercase; letter-spacing: 0.04em;">Course</h3>
+        <ul class="sidebar-list" id="lesson-sidebar"></ul>
+      </aside>
+
+      <article class="card lesson-body" id="lesson-content">
+        <p class="muted">Loading lesson...</p>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    Agent Learning Lab
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

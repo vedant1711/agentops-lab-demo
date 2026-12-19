@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Playground — Agent Learning Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">AL</span>
+        <span>Agent Learning Lab</span>
+      </a>
+      <nav class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="lesson.html?id=agents">Lessons</a>
+        <a class="active" href="playground.html">Playground</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="page-header">
+      <h1>Playground</h1>
+      <p>Pick an agent and a version, send a message, and inspect the steps it took.</p>
+    </div>
+
+    <div class="card toolbar">
+      <div class="field">
+        <label for="agent-select">Agent</label>
+        <select id="agent-select">
+          <option value="unit-converter">Unit Converter</option>
+          <option value="policy-faq">Policy FAQ</option>
+          <option value="trip-helper">Trip Helper</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="version-select">Version</label>
+        <select id="version-select">
+          <option value="v1">v1 (baseline)</option>
+          <option value="v2">v2 (updated rules)</option>
+        </select>
+      </div>
+
+      <div class="agent-meta">
+        <div><strong id="agent-desc"></strong></div>
+        <div>Instructions: <span id="agent-prompt"></span></div>
+      </div>
+
+      <button type="button" class="btn btn-sm" id="clear-chat-btn">Clear chat</button>
+    </div>
+
+    <div class="playground-grid">
+      <section class="panel">
+        <div class="panel-head">
+          <span>Chat</span>
+        </div>
+        <div id="chip-row" class="chip-row"></div>
+        <div id="chat-log" class="chat-log">
+          <p id="empty-chat" class="muted">Select an example question above or type a message to start.</p>
+        </div>
+        <form id="chat-form" class="send-row">
+          <input type="text" id="chat-input" placeholder="Ask a question...">
+          <button type="submit" class="btn btn-primary">Send</button>
+        </form>
+      </section>
+
+      <section class="panel">
+        <div class="panel-head">
+          <span>What the agent did</span>
+        </div>
+        <div id="steps-output" class="steps-body">
+          <p class="muted">Send a message to inspect the steps the agent took.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="footer">
+    Agent Learning Lab
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
